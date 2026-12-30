@@ -22,6 +22,9 @@ O jogo, atualizações, firmware e chaves **não** estão incluídos.
 
 ## Instalação no Eden
 
+(A instrução abaixo foi gerada por ia, mas eu fiquei sem paciência e simplesmente instalei o mod pelo .zip nas propriedades do jogo, então recomendo fazer isso pra poupar tempo, mas vou deixar também a instrução da ia)
+
+
 1. Feche o jogo.
 2. No Eden, clique com o botão direito em It Takes Two e escolha **Abrir local dos dados de mod** (Open Mod Data Location).
 3. Suba um nível, até a pasta `load`.
@@ -38,9 +41,6 @@ A dublagem **substitui as vozes em inglês**. Se ouvir outro idioma, coloque a v
 - 20 bancos de voz em inglês do jogo base não existem na dublagem de PC e ficam como no original.
 - Os poucos áudios em 6 canais foram convertidos para estéreo.
 
-## Como ajudar
-
-Abra uma [issue](../../issues) informando a fase, a cena, o que aconteceu (mudo, cortado, em inglês, travamento), a versão do Eden e do jogo.
 
 ## Verificação (opcional)
 
